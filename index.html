@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apoyo Universitario - Económicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .faq-content { display: none; }
+        .faq-item.active .faq-content { display: block; }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px;
+            border-radius: 50px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <header class="bg-blue-900 text-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Apoyo Universitario para Económicas</h1>
+        <p class="text-xl mb-8 text-blue-100">Contadores Públicos con más de 30 años de experiencia laboral y 6 años de éxito académico.</p>
+        <a href="https://wa.me/5491154776810" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition duration-300">
+            Reservar mi Clase
+        </a>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <section class="mb-16 text-center">
+            <h2 class="text-3xl font-bold mb-8">Nuestras Materias</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 shadow rounded-lg border-b-4 border-blue-600 font-semibold">Costos y Presupuestos</div>
+                <div class="bg-white p-4 shadow rounded-lg border-b-4 border-blue-600 font-semibold">Contabilidad Básica / Avanzada</div>
+                <div class="bg-white p-4 shadow rounded-lg border-b-4 border-blue-600 font-semibold">Impuestos</div>
+                <div class="bg-white p-4 shadow rounded-lg border-b-4 border-blue-600 font-semibold">Estados Contables / Auditoría</div>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-12 mb-16 items-center">
+            <div class="space-y-4">
+                <h2 class="text-3xl font-bold">¿Cómo trabajamos?</h2>
+                <ul class="space-y-3">
+                    <li><i class="fas fa-video text-blue-600 mr-2"></i> Clases por <strong>Zoom</strong> grabadas (Acceso por 2 años).</li>
+                    <li><i class="fas fa-pen-nib text-blue-600 mr-2"></i> Práctica sobre la ejercitación de <strong>tu cátedra</strong>.</li>
+                    <li><i class="fab fa-whatsapp text-blue-600 mr-2"></i> Consultas vía WhatsApp fuera de hora hasta el final de la cursada.</li>
+                </ul>
+            </div>
+            <div class="bg-blue-100 p-8 rounded-2xl">
+                <h3 class="text-2xl font-bold mb-4">Inversión y Horarios</h3>
+                <p class="mb-2"><strong>Clase individual (2h):</strong> $ 20.000</p>
+                <p class="mb-4"><strong>Grupos (+5 alumnos):</strong> $ 13.000 c/u</p>
+                <hr class="border-blue-200 mb-4">
+                <p class="text-sm">Lunes a Viernes: 10-12 | 15-17 | 18-20 hs</p>
+                <p class="text-sm">Sábados: 10-12 | 15-17 hs</p>
+                <p class="mt-4 font-bold text-blue-900 italic text-sm">Pago por transferencia previo a la clase.</p>
+            </div>
+        </section>
+
+        <section class="max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Preguntas Frecuentes</h2>
+            <div class="space-y-4">
+                <div class="faq-item bg-white shadow rounded-lg overflow-hidden border">
+                    <button class="w-full text-left p-4 font-bold flex justify-between items-center" onclick="toggleFaq(this)">
+                        ¿Qué incluye la respuesta por WhatsApp?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-content p-4 bg-gray-50 border-t">
+                        Podés enviarnos tus dudas puntuales sobre los ejercicios vistos en clase en cualquier momento. Te acompañamos hasta el final de tu cursada.
+                    </div>
+                </div>
+                <div class="faq-item bg-white shadow rounded-lg overflow-hidden border">
+                    <button class="w-full text-left p-4 font-bold flex justify-between items-center" onclick="toggleFaq(this)">
+                        ¿Cómo accedo a las grabaciones?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-content p-4 bg-gray-50 border-t">
+                        Finalizada la clase, subimos el video a una carpeta compartida de Google Drive donde tendrás acceso por 24 meses.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="https://wa.me/5491154776810" class="whatsapp-float flex items-center gap-2">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <span class="font-bold">¡Consultanos!</span>
+    </a>
+
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p>WhatsApp: 15 5477 6810 | Cursos dictados por Contadores Públicos.</p>
+    </footer>
+
+    <script>
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            item.classList.toggle('active');
+            button.querySelector('span').innerText = item.classList.contains('active') ? '-' : '+';
+        }
+    </script>
+</body>
+</html>
